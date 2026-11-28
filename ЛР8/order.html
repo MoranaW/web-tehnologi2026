@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформить заказ — ЛанчЭкспресс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lunch.css">
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+    <header>
+        <a href="index.html#home" class="logo">
+            <h1>ЛанчЭкспресс</h1>
+        </a>
+        <nav>
+            <a href="index.html#home" class="nav-btn">Главная</a>
+            <a href="lunch.html" class="nav-btn">Собрать ланч</a>
+            <a href="order.html" class="nav-btn active">Оформить заказ</a>
+            <a href="index.html#auth" class="nav-btn">Вход</a>
+            <a href="index.html#feedback" class="nav-btn">Обратная связь</a>
+            <a href="index.html#contacts" class="nav-btn">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="checkout-main">
+        <div class="checkout-layout">
+            <section class="checkout-composition">
+                <h2>Состав заказа</h2>
+
+                <p id="empty-cart-message" class="empty-cart-message" hidden>
+                    Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу
+                    <a href="lunch.html">Собрать ланч</a>.
+                </p>
+
+                <div class="dishes-grid checkout-dishes-grid" id="cart-items"></div>
+
+                <div class="checkout-summary" aria-live="polite">
+                    <h3>Ваш заказ</h3>
+
+                    <div class="summary-line">
+                        <span>Суп:</span>
+                        <span data-summary="soup">Не выбран</span>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Главное блюдо:</span>
+                        <span data-summary="main">Не выбрано</span>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Салат или стартер:</span>
+                        <span data-summary="salad">Не выбран</span>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Напиток:</span>
+                        <span data-summary="drink">Не выбран</span>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Десерт:</span>
+                        <span data-summary="dessert">Не выбран</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Итого:</span>
+                        <strong id="checkout-total">0 ₽</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="checkout-form-section">
+                <h2>Оформление заказа</h2>
+
+                <form id="checkout-form" class="order-form">
+                    <fieldset class="form-group">
+                        <legend>Ваши данные</legend>
+
+                        <div class="field">
+                            <label for="full_name">ФИО *</label>
+                            <input class="form-control" type="text" id="full_name" name="full_name" required autocomplete="name" placeholder="Введите фамилию, имя и отчество">
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email *</label>
+                            <input class="form-control" type="email" id="email" name="email" required autocomplete="email" placeholder="example@mail.ru">
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Телефон *</label>
+                            <input class="form-control" type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__">
+                        </div>
+
+                        <div class="field">
+                            <label for="delivery_address">Адрес доставки *</label>
+                            <input class="form-control" type="text" id="delivery_address" name="delivery_address" required autocomplete="street-address" placeholder="Улица, дом, квартира/офис">
+                        </div>
+
+                        <div class="field checkbox-field">
+                            <label>
+                                <input type="checkbox" name="subscribe" value="1">
+                                Получать новости и специальные предложения
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form-group">
+                        <legend>Параметры доставки</legend>
+
+                        <div class="field">
+                            <span class="field-label">Время доставки *</span>
+
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="delivery_type" value="now" checked>
+                                    Как можно быстрее
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="delivery_type" value="by_time">
+                                    К определённому времени
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="delivery_time">Укажите время</label>
+                            <input class="form-control" type="time" id="delivery_time" name="delivery_time" min="07:00" max="23:00" step="300" disabled>
+                            <small class="field-note">
+                                При доставке к определённому времени: с 07:00 до 23:00, шаг 5 минут.
+                            </small>
+                        </div>
+
+                        <div class="field">
+                            <label for="comment">Комментарий к заказу</label>
+                            <textarea class="form-control" id="comment" name="comment" rows="4" placeholder="Пожелания к курьеру, код домофона..."></textarea>
+                        </div>
+
+                        <div class="field checkbox-field">
+                            <label>
+                                <input type="checkbox" name="agree" required>
+                                Я согласен(на) на обработку персональных данных *
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="submit-btn" id="submit-order">
+                        Отправить заказ
+                    </button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Адрес: г. Москва, ул. Тверская, д. 15</p>
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@lunchexpress.ru">info@lunchexpress.ru</a></p>
+    </footer>
+
+    <script src="dishes.js"></script>
+    <script src="order.js"></script>
+</body>
+</html>
