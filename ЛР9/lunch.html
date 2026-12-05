@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Собрать ланч — ЛанчЭкспресс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lunch.css">
+    <link rel="stylesheet" href="order.css">
+    <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+    <header>
+        <a href="index.html#home" class="logo">
+            <h1>ЛанчЭкспресс</h1>
+        </a>
+        <nav>
+            <a href="index.html#home" class="nav-btn">Главная</a>
+            <a href="lunch.html" class="nav-btn active">Собрать ланч</a>
+            <a href="order.html" class="nav-btn">Оформить заказ</a>
+            <a href="orders.html" class="nav-btn">Заказы</a>
+            <a href="index.html#auth" class="nav-btn">Вход</a>
+            <a href="index.html#feedback" class="nav-btn">Обратная связь</a>
+            <a href="index.html#contacts" class="nav-btn">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+           <section class="combos-section">
+    <h2>Доступные для заказа комбо</h2>
+    <div class="combos-grid">
+        <div class="combo-card">
+            <div class="combo-dish"><img src="icons/soup.png" alt="Суп"><span>Суп</span></div>
+            <div class="combo-dish"><img src="icons/main.png" alt="Главное блюдо"><span>Главное блюдо</span></div>
+            <div class="combo-dish"><img src="icons/salad.png" alt="Салат"><span>Салат</span></div>
+            <div class="combo-dish"><img src="icons/drink.png" alt="Напиток"><span>Напиток</span></div>
+        </div>
+        <div class="combo-card">
+            <div class="combo-dish"><img src="icons/soup.png" alt="Суп"><span>Суп</span></div>
+            <div class="combo-dish"><img src="icons/main.png" alt="Главное блюдо"><span>Главное блюдо</span></div>
+            <div class="combo-dish"><img src="icons/drink.png" alt="Напиток"><span>Напиток</span></div>
+        </div>
+        <div class="combo-card">
+            <div class="combo-dish"><img src="icons/soup.png" alt="Суп"><span>Суп</span></div>
+            <div class="combo-dish"><img src="icons/salad.png" alt="Салат"><span>Салат</span></div>
+            <div class="combo-dish"><img src="icons/drink.png" alt="Напиток"><span>Напиток</span></div>
+        </div>
+        <div class="combo-card">
+            <div class="combo-dish"><img src="icons/main.png" alt="Главное блюдо"><span>Главное блюдо</span></div>
+            <div class="combo-dish"><img src="icons/salad.png" alt="Салат"><span>Салат</span></div>
+            <div class="combo-dish"><img src="icons/drink.png" alt="Напиток"><span>Напиток</span></div>
+        </div>
+        <div class="combo-card">
+            <div class="combo-dish"><img src="icons/main.png" alt="Главное блюдо"><span>Главное блюдо</span></div>
+            <div class="combo-dish"><img src="icons/drink.png" alt="Напиток"><span>Напиток</span></div>
+        </div>
+        <div class="combo-card dessert-info-card">
+            <div class="combo-dish">
+                <img src="icons/desert.png" alt="Десерт">
+                <span>Десерт</span>
+            </div>
+            <span class="dessert-subtext">(Можно добавить к любому заказу)</span>
+        </div>
+    </div>
+</section>
+            <section class="menu-section" data-category="soup">
+                <h2>1. Выберите суп</h2>
+                <div class="filter-group">
+                    <button type="button" class="filter-btn" data-kind="fish">Рыбный</button>
+                    <button type="button" class="filter-btn" data-kind="meat">Мясной</button>
+                    <button type="button" class="filter-btn" data-kind="veg">Вегетарианский</button>
+                </div>
+                <div class="dishes-grid" id="soup-grid"></div>
+            </section>
+
+            <section class="menu-section" data-category="main">
+                <h2>2. Выберите главное блюдо</h2>
+                <div class="filter-group">
+                    <button type="button" class="filter-btn" data-kind="fish">Рыбное</button>
+                    <button type="button" class="filter-btn" data-kind="meat">Мясное</button>
+                    <button type="button" class="filter-btn" data-kind="veg">Вегетарианское</button>
+                </div>
+                <div class="dishes-grid" id="main-grid"></div>
+            </section>
+
+            <section class="menu-section" data-category="salad">
+                <h2>3. Выберите салат или другое дополнение</h2>
+                <div class="filter-group">
+                    <button type="button" class="filter-btn" data-kind="fish">Рыбный</button>
+                    <button type="button" class="filter-btn" data-kind="meat">Мясной</button>
+                    <button type="button" class="filter-btn" data-kind="veg">Вегетарианский</button>
+                </div>
+                <div class="dishes-grid" id="salad-grid"></div>
+            </section>
+
+            <section class="menu-section" data-category="drink">
+                <h2>4. Выберите напиток</h2>
+                <div class="filter-group">
+                    <button type="button" class="filter-btn" data-kind="cold">Холодный</button>
+                    <button type="button" class="filter-btn" data-kind="hot">Горячий</button>
+                </div>
+                <div class="dishes-grid" id="drink-grid"></div>
+            </section>
+
+            <section class="menu-section" data-category="dessert">
+                <h2>5. Выберите десерт</h2>
+                <div class="filter-group">
+                    <button type="button" class="filter-btn" data-kind="small">Маленькая порция</button>
+                    <button type="button" class="filter-btn" data-kind="medium">Средняя порция</button>
+                    <button type="button" class="filter-btn" data-kind="large">Большая порция</button>
+                </div>
+                <div class="dishes-grid" id="dessert-grid"></div>
+            </section>
+            <section class="cart-panel" id="cart-panel" hidden aria-live="polite">
+                <div class="cart-panel-info">
+                    <h2>Ваш заказ</h2>
+                    <p>Текущая стоимость: <strong id="cart-total">0 ₽</strong></p>
+                    <p class="cart-panel-hint" id="checkout-hint"></p>
+                </div>
+                <a class="checkout-link is-disabled"
+                id="checkout-link"
+                href="order.html"
+                aria-disabled="true"
+                tabindex="-1">
+                 Перейти к оформлению
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Адрес: г. Москва, ул. Тверская, д. 15</p>
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@lunchexpress.ru">info@lunchexpress.ru</a></p>
+    </footer>
+
+    <script src="dishes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
