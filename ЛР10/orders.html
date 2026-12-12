@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказы — ЛанчЭкспресс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="orders.css">
+</head>
+<body>
+    <header>
+        <a href="index.html#home" class="logo">
+            <h1>ЛанчЭкспресс</h1>
+        </a>
+        <nav>
+            <a href="index.html#home" class="nav-btn">Главная</a>
+            <a href="lunch.html" class="nav-btn">Собрать ланч</a>
+            <a href="order.html" class="nav-btn">Оформить заказ</a>
+            <a href="orders.html" class="nav-btn active">Заказы</a>
+            <a href="index.html#auth" class="nav-btn">Вход</a>
+            <a href="index.html#feedback" class="nav-btn">Обратная связь</a>
+            <a href="index.html#contacts" class="nav-btn">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="orders-main">
+        <section class="orders-section">
+            <h2>История заказов</h2>
+            <p class="local-storage-note">История заказов хранится в этом браузере.</p>
+            <p id="orders-empty" class="orders-empty" hidden>
+                У вас пока нет оформленных заказов.
+            </p>
+            <div id="orders-list" class="orders-list"></div>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Адрес: г. Москва, ул. Тверская, д. 15</p>
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@lunchexpress.ru">info@lunchexpress.ru</a></p>
+    </footer>
+
+    <div class="modal-backdrop" id="details-modal" hidden>
+        <section class="modal-window" role="dialog" aria-modal="true" aria-labelledby="details-title">
+            <button type="button" class="modal-close" data-close="details-modal" aria-label="Закрыть">×</button>
+            <h2 id="details-title">Информация о заказе</h2>
+            <div id="details-content" class="modal-content-area"></div>
+            <div class="modal-actions">
+                <button type="button" class="modal-primary" data-close="details-modal">Ок</button>
+            </div>
+        </section>
+    </div>
+
+    <div class="modal-backdrop" id="edit-modal" hidden>
+        <section class="modal-window" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+            <button type="button" class="modal-close" data-close="edit-modal" aria-label="Закрыть">×</button>
+            <h2 id="edit-title">Редактирование заказа</h2>
+            <form id="edit-order-form" class="edit-order-form">
+                <div class="field">
+                    <label for="edit-full-name">ФИО *</label>
+                    <input class="form-control" id="edit-full-name" name="full_name" type="text" required>
+                </div>
+
+                <div class="field">
+                    <label for="edit-email">Email *</label>
+                    <input class="form-control" id="edit-email" name="email" type="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="edit-phone">Телефон *</label>
+                    <input class="form-control" id="edit-phone" name="phone" type="tel" required>
+                </div>
+
+                <div class="field">
+                    <label for="edit-address">Адрес доставки *</label>
+                    <input class="form-control" id="edit-address" name="delivery_address" type="text" required>
+                </div>
+
+                <div class="field">
+                    <span class="field-label">Время доставки *</span>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="delivery_type" value="now" required>
+                            Как можно быстрее
+                        </label>
+                        <label>
+                            <input type="radio" name="delivery_type" value="by_time" required>
+                            К определённому времени
+                        </label>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="edit-delivery-time">Укажите время</label>
+                    <input class="form-control" id="edit-delivery-time" name="delivery_time" type="time" min="07:00" max="23:00" step="300">
+                </div>
+
+                <div class="field">
+                    <label for="edit-comment">Комментарий</label>
+                    <textarea class="form-control" id="edit-comment" name="comment" rows="3"></textarea>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="submit" class="modal-primary">Сохранить</button>
+                    <button type="button" class="modal-secondary" data-close="edit-modal">Отмена</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <div class="modal-backdrop" id="delete-modal" hidden>
+        <section class="modal-window modal-window-small" role="dialog" aria-modal="true" aria-labelledby="delete-title">
+            <button type="button" class="modal-close" data-close="delete-modal" aria-label="Закрыть">×</button>
+            <h2 id="delete-title">Удаление заказа</h2>
+            <p id="delete-message">Вы действительно хотите удалить заказ?</p>
+            <div class="modal-actions">
+                <button type="button" class="modal-danger" id="confirm-delete">Да</button>
+                <button type="button" class="modal-secondary" data-close="delete-modal">Отмена</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="dishes.js"></script>
+    <script src="orders.js"></script>
+</body>
+</html>

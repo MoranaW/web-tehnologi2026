@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ЛанчЭкспресс — доставка бизнес-ланчей</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand brand-logo" href="#home">
+                <span class="brand-icon">🥗</span>
+                ЛанчЭкспресс
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Главная</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#advantages">Преимущества</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="lunch.html">Собрать ланч</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">Оформить заказ</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="orders.html">Заказы</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacts">Контакты</a>
+                    </li>
+                </ul>
+
+                <a href="lunch.html" class="btn btn-primary navbar-order-btn ms-lg-3 mt-3 mt-lg-0">
+                    Заказать обед
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero-section" id="home">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+                        <span class="hero-label">
+                            ДОСТАВКА БИЗНЕС-ЛАНЧЕЙ В МОСКВЕ
+                        </span>
+
+                        <h1 class="hero-title mt-3">
+                            Вкусный обед
+                            <span>прямо в офис</span>
+                        </h1>
+
+                        <p class="hero-description mt-4">
+                            ЛанчЭкспресс — это свежие и вкусные бизнес-ланчи
+                            с доставкой. Выбирайте любимые блюда, собирайте
+                            собственный обед и наслаждайтесь вкусной едой
+                            без лишних забот.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+                            <a href="lunch.html" class="btn btn-primary btn-lg main-action">
+                                Собрать ланч
+                            </a>
+
+                            <a href="#advantages" class="btn btn-outline-primary btn-lg secondary-action">
+                                О компании
+                            </a>
+                        </div>
+
+                        <div class="hero-note mt-4">
+                            <span>✓</span>
+                            Свежие блюда каждый день
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="hero-image-wrapper">
+                            <img
+                                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85"
+                                alt="Красиво сервированный обеденный стол"
+                                class="hero-image"
+                            >
+
+                            <div class="hero-image-card">
+                                <span class="hero-card-icon">💙</span>
+                                <div>
+                                    <strong>Время обедать!</strong>
+                                    <p class="mb-0">Вкусно, свежо, удобно</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="advantages-section py-5" id="advantages">
+            <div class="container py-lg-4">
+
+                <div class="text-center section-heading mb-5">
+                    <span class="section-label">ПОЧЕМУ МЫ?</span>
+                    <h2 class="section-title mt-2">
+                        Ваш обед — наша забота
+                    </h2>
+                    <p class="section-description">
+                        Всё необходимое для вкусного и комфортного обеда
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon">🚚</div>
+                            <h3>Быстрая доставка</h3>
+                            <p>
+                                Доставляем бизнес-ланчи в офисы Москвы.
+                                При заказе от 1000 рублей доставка бесплатная.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon">🥬</div>
+                            <h3>Свежие продукты</h3>
+                            <p>
+                                Используем свежие ингредиенты от проверенных
+                                поставщиков. Блюда готовятся перед отправкой.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="benefit-card h-100">
+                            <div class="benefit-icon">🍽️</div>
+                            <h3>Разнообразное меню</h3>
+                            <p>
+                                Меню обновляется каждую неделю.
+                                Каждый сможет подобрать обед по своему вкусу.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="how-section py-5">
+            <div class="container py-lg-4">
+
+                <div class="text-center section-heading mb-5">
+                    <span class="section-label">ВСЁ ПРОСТО</span>
+                    <h2 class="section-title mt-2">
+                        Как получить свой обед?
+                    </h2>
+                </div>
+
+                <div class="row g-4 text-center">
+
+                    <div class="col-md-4">
+                        <div class="step-number">01</div>
+                        <h3 class="step-title">Выберите блюда</h3>
+                        <p class="step-description">
+                            Перейдите в меню и составьте обед
+                            из любимых блюд.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="step-number">02</div>
+                        <h3 class="step-title">Оформите заказ</h3>
+                        <p class="step-description">
+                            Укажите контактные данные и удобное
+                            время доставки.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="step-number">03</div>
+                        <h3 class="step-title">Наслаждайтесь</h3>
+                        <p class="step-description">
+                            Получите свой обед и устройте
+                            вкусный перерыв.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section py-5">
+            <div class="container py-lg-3">
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-8">
+                        <span class="cta-label">ВАШ ИДЕАЛЬНЫЙ ОБЕД</span>
+                        <h2 class="cta-title mt-2">
+                            Пора сделать перерыв вкуснее!
+                        </h2>
+                        <p class="cta-description mb-0">
+                            Соберите собственный бизнес-ланч
+                            из разнообразных блюд ЛанчЭкспресс.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="lunch.html" class="btn btn-light btn-lg cta-button">
+                            Перейти к меню
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="contacts-section py-5" id="contacts">
+            <div class="container py-lg-4">
+
+                <div class="text-center section-heading mb-5">
+                    <span class="section-label">МЫ НА СВЯЗИ</span>
+                    <h2 class="section-title mt-2">
+                        Остались вопросы?
+                    </h2>
+                    <p class="section-description">
+                        Напишите нам или воспользуйтесь контактами ниже
+                    </p>
+                </div>
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5">
+                        <div class="contact-info-card h-100">
+                            <h3>Контактная информация</h3>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">📍</div>
+                                <div>
+                                    <strong>Адрес</strong>
+                                    <p>г. Москва, ул. Тверская, д. 15</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">📞</div>
+                                <div>
+                                    <strong>Телефон</strong>
+                                    <p>
+                                        <a href="tel:+74951234567">
+                                            +7 (495) 123-45-67
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">✉️</div>
+                                <div>
+                                    <strong>Email</strong>
+                                    <p>
+                                        <a href="mailto:info@lunchexpress.ru">
+                                            info@lunchexpress.ru
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-note mt-4">
+                                Мы всегда рады вашим вопросам,
+                                предложениям и отзывам!
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="feedback-card">
+                            <h3>Форма обратной связи</h3>
+                            <p class="feedback-description">
+                                Заполните форму, и мы обязательно
+                                ознакомимся с вашим обращением.
+                            </p>
+
+                            <form id="feedbackForm" novalidate>
+
+                                <div class="mb-3">
+                                    <label for="feedbackName" class="form-label">
+                                        Ваше имя *
+                                    </label>
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="feedbackName"
+                                        name="name"
+                                        placeholder="Введите ваше имя"
+                                        required
+                                        minlength="2"
+                                    >
+                                    <div class="invalid-feedback">
+                                        Укажите имя.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="feedbackEmail" class="form-label">
+                                        Email *
+                                    </label>
+                                    <input
+                                        type="email"
+                                        class="form-control"
+                                        id="feedbackEmail"
+                                        name="email"
+                                        placeholder="example@mail.ru"
+                                        required
+                                    >
+                                    <div class="invalid-feedback">
+                                        Укажите корректный email.
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="feedbackSubject" class="form-label">
+                                        Тема обращения
+                                    </label>
+                                    <select
+                                        class="form-select"
+                                        id="feedbackSubject"
+                                        name="subject"
+                                    >
+                                        <option value="question">Вопрос</option>
+                                        <option value="suggestion">Предложение</option>
+                                        <option value="review">Отзыв</option>
+                                        <option value="complaint">Жалоба</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="feedbackMessageText" class="form-label">
+                                        Сообщение *
+                                    </label>
+                                    <textarea
+                                        class="form-control"
+                                        id="feedbackMessageText"
+                                        name="message"
+                                        rows="4"
+                                        placeholder="Напишите ваше сообщение..."
+                                        required
+                                        minlength="5"
+                                    ></textarea>
+                                    <div class="invalid-feedback">
+                                        Напишите сообщение не короче 5 символов.
+                                    </div>
+                                </div>
+
+                                <div class="form-check mb-4">
+                                    <input
+                                        class="form-check-input"
+                                        type="checkbox"
+                                        id="feedbackAgree"
+                                        required
+                                    >
+                                    <label class="form-check-label" for="feedbackAgree">
+                                        Согласен на обработку персональных данных *
+                                    </label>
+                                    <div class="invalid-feedback">
+                                        Необходимо ваше согласие.
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary feedback-submit">
+                                    Отправить сообщение
+                                </button>
+
+                                <div
+                                    id="feedbackSuccess"
+                                    class="alert alert-info mt-3 d-none"
+                                    role="status"
+                                >
+                                    Форма заполнена успешно. Для реальной отправки обращения необходимо подключить сервер.
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center gy-3">
+
+                <div class="col-md-6 text-center text-md-start">
+                    <a href="#home" class="footer-brand">
+                        🥗 ЛанчЭкспресс
+                    </a>
+                    <p class="footer-text mb-0">
+                        Вкусные бизнес-ланчи с доставкой
+                    </p>
+                </div>
+
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="footer-text mb-0">
+                        © 2026 ЛанчЭкспресс. Все права защищены.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+    <script>
+        const feedbackForm = document.getElementById('feedbackForm');
+        const feedbackSuccess = document.getElementById('feedbackSuccess');
+
+        feedbackForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            if (!feedbackForm.checkValidity()) {
+                feedbackForm.classList.add('was-validated');
+                return;
+            }
+
+            feedbackSuccess.classList.remove('d-none');
+            feedbackForm.reset();
+            feedbackForm.classList.remove('was-validated');
+        });
+    </script>
+
+</body>
+</html>

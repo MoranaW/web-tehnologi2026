@@ -1,0 +1,265 @@
+
+.orders-main {
+    max-width: 1150px;
+}
+
+.orders-section {
+    min-height: 300px;
+}
+
+.local-storage-note {
+    margin: -8px 0 20px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.orders-empty {
+    padding: 22px;
+    border-radius: 10px;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.orders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.history-order-card {
+    padding: 22px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.history-order-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.history-order-heading h3 {
+    color: #0f172a;
+    font-size: 18px;
+}
+
+.history-order-date {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.history-order-info {
+    display: grid;
+    gap: 7px;
+    color: #334155;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.history-order-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.history-btn,
+.modal-primary,
+.modal-secondary,
+.modal-danger {
+    border: 0;
+    border-radius: 7px;
+    padding: 10px 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.details-btn,
+.modal-primary {
+    color: #ffffff;
+    background: #4361ee;
+}
+
+.details-btn:hover,
+.modal-primary:hover {
+    background: #3a0ca3;
+}
+
+.edit-btn {
+    color: #ffffff;
+    background: #64748b;
+}
+
+.edit-btn:hover {
+    background: #475569;
+}
+
+.delete-btn,
+.modal-danger {
+    color: #ffffff;
+    background: #b94a48;
+}
+
+.delete-btn:hover,
+.modal-danger:hover {
+    background: #923a38;
+}
+
+.modal-secondary {
+    color: #334155;
+    background: #e2e8f0;
+}
+
+.modal-secondary:hover {
+    background: #cbd5e1;
+}
+
+.modal-backdrop[hidden] {
+    display: none;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    overflow-y: auto;
+    background: rgba(15, 23, 42, 0.58);
+}
+
+.modal-window {
+    position: relative;
+    width: min(100%, 650px);
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+    padding: 28px;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.25);
+}
+
+.modal-window-small {
+    width: min(100%, 440px);
+}
+
+.modal-window h2 {
+    padding-right: 35px;
+    font-size: 21px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 50%;
+    color: #475569;
+    background: #f1f5f9;
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: #0f172a;
+    background: #e2e8f0;
+}
+
+.modal-content-area {
+    display: grid;
+    gap: 18px;
+}
+
+.details-grid,
+.details-composition {
+    display: grid;
+    gap: 9px;
+}
+
+.details-composition h3 {
+    margin: 4px 0;
+    color: #4361ee;
+    font-size: 16px;
+}
+
+.details-row {
+    display: grid;
+    grid-template-columns: minmax(130px, 0.7fr) minmax(0, 1.3fr);
+    gap: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.details-row strong {
+    color: #334155;
+}
+
+.details-row span {
+    color: #475569;
+}
+
+.edit-order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.edit-order-form .field {
+    margin-bottom: 8px;
+}
+
+.edit-order-form textarea {
+    resize: vertical;
+}
+
+.modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 18px;
+}
+
+.modal-open {
+    overflow: hidden;
+}
+
+@media (max-width: 650px) {
+    .history-order-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .history-order-actions {
+        flex-direction: column;
+    }
+
+    .history-btn {
+        width: 100%;
+    }
+
+    .modal-window {
+        padding: 22px 18px;
+    }
+
+    .details-row {
+        grid-template-columns: 1fr;
+        gap: 3px;
+    }
+}
